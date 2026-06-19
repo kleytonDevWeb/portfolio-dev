@@ -1,6 +1,6 @@
 let prompt = window.prompt('Qual é Seu Nome');
 
-if (prompt === "") {
+if (prompt === null || prompt === "") {
   prompt = "Indivíduo";
 }
 
