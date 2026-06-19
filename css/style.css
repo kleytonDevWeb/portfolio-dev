@@ -1,0 +1,32 @@
+@charset "UTF-8";
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: linear-gradient(to right, lightblue, lightgray);
+  font-size: 0.9em;
+}
+
+h1 {
+  font-size: 3rem;
+  text-align: center;
+  color: darkblue;
+  margin-top: 20px;
+  text-shadow: 2px 2px 20px darkviolet, 2px 2px 30px blue;
+}
+
+p {
+  margin-top: 30px;
+  margin-left: 10px;
+  margin-right: 10px;
+  color: black;
+  font-size: 1.2rem;
+  font-weight: bold;
+  font-family: Arial;
+  text-align: center;
+  text-shadow: 0.6px 0.6px 4px white;
+}
